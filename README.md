@@ -19,6 +19,8 @@ lsbench "typescript-language-server --stdio" \
 
 ## Installation
 
+lsbench requires Node.js 24 or newer.
+
 Install globally to get the CLI:
 
 ```bash
